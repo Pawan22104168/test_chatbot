@@ -1,0 +1,4 @@
+{
+  "input_variables": ["query"],
+  "template": "Answer the following query: {query}"
+}

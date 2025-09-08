@@ -1,0 +1,7 @@
+langchain
+openai
+pandas
+plotly
+chromadb
+tiktoken
+langchain_community
